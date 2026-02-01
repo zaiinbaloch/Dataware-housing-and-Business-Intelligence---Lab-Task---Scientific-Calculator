@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scientific Calculator</title>
+    <style>
+        body { font-family: Arial; text-align: center; }
+        input, button { margin: 5px; padding: 10px; }
+    </style>
+</head>
+<body>
+
+<h2>Scientific Calculator</h2>
+
+<form method="POST">
+    <input type="number" step="any" name="x" placeholder="Value X">
+    <input type="number" step="any" name="y" placeholder="Value Y (optional)">
+    <br>
+
+    <button name="operation" value="add">+</button>
+    <button name="operation" value="sub">-</button>
+    <button name="operation" value="mul">×</button>
+    <button name="operation" value="div">÷</button>
+    <button name="operation" value="sqrt">√</button>
+    <button name="operation" value="pow">xʸ</button>
+    <button name="operation" value="sin">sin</button>
+    <button name="operation" value="cos">cos</button>
+</form>
+
+{% if result is not none %}
+    <h3>Result: {{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
